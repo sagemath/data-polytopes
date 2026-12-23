@@ -62,7 +62,7 @@ def check_sdist(path: Path) -> None:
     root = f"{DISTRIBUTION}-{VERSION}"
     for name in (
         "pyproject.toml",
-        "MANIFEST.in",
+        "meson.build",
         "README.md",
         "LICENSE",
         "DATA_LICENSES.md",

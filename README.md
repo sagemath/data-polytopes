@@ -74,11 +74,16 @@ Do not publish a release until the data-license caveat above has been resolved.
 ## Development
 
 ```console
-python -m pip install -e .
-python -m pytest
+python -m pip install build pytest
 python -m build
+python -m pip install dist/*.whl
+python -m pytest
 python tools/check_artifacts.py dist/*.whl dist/*.tar.gz
 ```
+
+The build uses meson-python and produces a pure-Python wheel from the source
+distribution. Commit changes before building an sdist: Meson includes the
+files from the current Git commit.
 
 ## Migration from the previous package
 
